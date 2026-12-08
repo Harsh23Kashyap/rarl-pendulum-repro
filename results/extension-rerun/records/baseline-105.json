@@ -1,0 +1,18 @@
+{
+ "mode": "baseline",
+ "seed": 105,
+ "curve": {
+  "1": 1000.0,
+  "4": 1000.0,
+  "8": 52.5,
+  "12": 40.0,
+  "16": 15.0,
+  "20": 12.0,
+  "24": 11.0,
+  "32": 9.5
+ },
+ "heavy_score": 17.5,
+ "default_mass_return": 1000.0,
+ "force_profile": null,
+ "seconds": 32.9
+}

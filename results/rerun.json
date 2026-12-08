@@ -1,0 +1,43 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment/.venv (uv.lock), no new build; children run with PYTHONDONTWRITEBYTECODE=1, an empty PYTHONPYCACHEPREFIX and PYTHONNOUSERSITE=1",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python -B ./scripts/rerun_clean.py extension-rerun-2",
+  "python3 -B validate/compare_rerun.py extension-a1 extension-rerun-2"
+ ],
+ "original_dir": "results/extension-a1",
+ "rerun_dir": "results/extension-rerun-2",
+ "compared": [
+  "rows[*].heavy_score",
+  "rows[*].curve",
+  "rows[*].force_profile",
+  "precheck[*].curve",
+  "primary contrast sign (RARL minus random)"
+ ],
+ "excluded_fields": [
+  "rows[*].seconds",
+  "precheck[*].seconds",
+  "receipts seconds"
+ ],
+ "tolerances": {
+  "rows[*].heavy_score": "absolute 50.0",
+  "primary contrast": "same sign",
+  "curves": "reported, exact match not required by PROTOCOL.md"
+ },
+ "matched": true,
+ "differences": [],
+ "detail": {
+  "policies_compared": "18 of 18",
+  "exact_curve_and_profile_matches": "18 of 18",
+  "precheck_curves_identical": true,
+  "primary_mean_original": -14.22,
+  "primary_mean_rerun": -14.22
+ },
+ "earlier_attempts": [
+  {
+   "dir": "results/extension-rerun",
+   "records": 17,
+   "has_summary": false
+  }
+ ]
+}

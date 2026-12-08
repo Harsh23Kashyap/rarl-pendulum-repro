@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["rarl-pendulum-bench"],
+  "steps": [
+    {"name": "choose seed 101", "actions": [{"click": "[data-seed='101']"}], "expect": [{"text": ["#pair-diff", "-26\\.4"]}, {"text": ["#seed-h", "101"]}]},
+    {"name": "choose seed 103 and read force note", "actions": [{"click": "[data-seed='103']"}], "expect": [{"text": ["#force-note", "1\\.29"]}]},
+    {"name": "open methods", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["light", "dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

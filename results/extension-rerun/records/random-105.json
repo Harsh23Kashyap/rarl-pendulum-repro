@@ -1,0 +1,22 @@
+{
+ "mode": "random",
+ "seed": 105,
+ "curve": {
+  "1": 1000.0,
+  "4": 1000.0,
+  "8": 760.0,
+  "12": 114.0,
+  "16": 52.5,
+  "20": 32.0,
+  "24": 18.5,
+  "32": 11.5
+ },
+ "heavy_score": 45.7,
+ "default_mass_return": 1000.0,
+ "force_profile": {
+  "ratio": null,
+  "n_high": 0,
+  "n_low": 4000
+ },
+ "seconds": 31.2
+}

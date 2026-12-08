@@ -1,0 +1,6 @@
+# Chart axis ticks on the 0 to 1000 return scale (structural, not results)
+250
+500
+750
+# License version in "CC BY 4.0" (structural)
+4.0

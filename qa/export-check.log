@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/rarl-pendulum-seed-103.json"
+exit 0
+export check PASS seed 103
+

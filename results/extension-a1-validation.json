@@ -1,0 +1,181 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension-a1/summary.json": "aebe3526e0fc99d2bdfd09053f6554ca3a410b7072b93d929b45c8f57f2ac9b8",
+  "results/extension-a1-analysis.json": "86f805d7aac6af88900c48b82ec3890b37901bcce6bd447601ac7748b36933c2",
+  "results/freeze.json": "8c60723a691139640333dd58bc506182f6717afa273b6de3b0ba0efe94902352",
+  "results/extension-a1/records/baseline-100.json": "a89b665f18369f11ef6cae4dacf0e023831cf14945fcfaaccf77229db309b59d",
+  "results/extension-a1/records/baseline-101.json": "30bd00d07435916128598d6155ac60017c5a1688dd99df8813d96193a0792b2a",
+  "results/extension-a1/records/baseline-102.json": "fb8461e0c911a713f25c3bc38131f90da592e7e340ca17ed146fd26368984a07",
+  "results/extension-a1/records/baseline-103.json": "dd2d1419f92b74b383f8d059b0ced11c90c20cc6c37bff4e8ca7790f534ff436",
+  "results/extension-a1/records/baseline-104.json": "e15278460d88dda1b83e2be66d1b3a07e683498a6e81b1efd14ce291aef29825",
+  "results/extension-a1/records/baseline-105.json": "7573e63610c4d403db850e7b214d086538a89205397811589ac9649db0f5c6da",
+  "results/extension-a1/records/random-100.json": "84ab9b916c2544fff6e1bcf5deac42dcf7a27af19fe2d95464160cb223b6b95e",
+  "results/extension-a1/records/random-101.json": "f3460a313d23f4050080a2f1e4c94100cdedd7b443077e8faf105d46af07ff9c",
+  "results/extension-a1/records/random-102.json": "b92d4a98bc3b34e1d8d8f312f43cbdabeccd6198e6f81f7a9010f44c6b09c5dd",
+  "results/extension-a1/records/random-103.json": "9271bbe921ba70a03a80fa22f796937da17fdfdb04a28d17c9a3aea1d09dfd8e",
+  "results/extension-a1/records/random-104.json": "b5ec5a5a49f223927c7bae87ae8537a924e42a867562f40a5d143b06ced990f3",
+  "results/extension-a1/records/random-105.json": "b2f3a60c45ef2bc339feb9bb8a16c06f56ee0352784931696052b41125c5f951",
+  "results/extension-a1/records/rarl-100.json": "2ca67abb21e3277564c6160b6e39a700891ee197efcdf2b4b0245cd33f347679",
+  "results/extension-a1/records/rarl-101.json": "9aa84594eb1394a879a6fbacf1f0615c303b2b8a76ab53787c37233bbab3ddb1",
+  "results/extension-a1/records/rarl-102.json": "524dd7949989f85e6e21985864ee55e0d4eb097f6c46af664a70199b913051a3",
+  "results/extension-a1/records/rarl-103.json": "9a8517bd163e4b9d7b3acaf3062f5478616a9689c444cceeae78c033470729af",
+  "results/extension-a1/records/rarl-104.json": "c717534d0eb5401782ae3d5f2a133ea31384ea39de8c14d2834ceb242ae163e9",
+  "results/extension-a1/records/rarl-105.json": "6fb9155f463b9b99ab041c30d923c0c13ddbfc9bb1ea3d9e7b82cb7d57ea7fce",
+  "results/extension-a1/receipts/precheck-rarl-0.json.gz": "1f1189a2db894b43137327463c2de90a83056b0c0fae2bce86a280de573dff80",
+  "results/extension-a1/receipts/precheck-rarl-1.json.gz": "1b5d8a266046703fb683498c0a3d67070eb464ad8ad9e74e94fafa2d7e323e65",
+  "results/extension-a1/receipts/records-baseline-100.json.gz": "472fac4e2f1273b21f930f85d7f460ddd1f549cd8b57d385613a8f4516405c3e",
+  "results/extension-a1/receipts/records-baseline-101.json.gz": "ef68c15c6d0ca631f4e3592166dfc8c08e5143be377db54dff72192de9b2ed8b",
+  "results/extension-a1/receipts/records-baseline-102.json.gz": "043756c278c7c4a3bc7bc50ee2b22a615ea96d9a974860c97661a6027f2548fb",
+  "results/extension-a1/receipts/records-baseline-103.json.gz": "e5115d426d7a8dbf62170caf472dfba2cacc1d311c08260eef915a2d36176f8d",
+  "results/extension-a1/receipts/records-baseline-104.json.gz": "309eed7a938520af01cbd0f0e6afbcc77d387f0e6b1fdd6d9ecebbb8cda86b81",
+  "results/extension-a1/receipts/records-baseline-105.json.gz": "1baeeb1d4cfcb85420b95555ae1fe5288fc19d7f2a491e813c0b99443a2d03a1",
+  "results/extension-a1/receipts/records-random-100.json.gz": "7ba6832d473c7c9a27d1a0b4dd49463ee58731b383a49f51cf4509f4d09b46c8",
+  "results/extension-a1/receipts/records-random-101.json.gz": "25ebe596416ca210dbedd1327b2ac652d3de60f695d8d962cb409aa82a912126",
+  "results/extension-a1/receipts/records-random-102.json.gz": "acdc3f86407aaf3773d4227ad6a2c664f78b4daa74849d879cd66fd2f80d5cd4",
+  "results/extension-a1/receipts/records-random-103.json.gz": "46968005ee1db22fc039ad3053b09f80a13f3ab4e6261bc387c13cdff1ef8efb",
+  "results/extension-a1/receipts/records-random-104.json.gz": "c142f7c36a1156abe51c1b6944321777bfa8da5a036e8cb481bdd506053ceef9",
+  "results/extension-a1/receipts/records-random-105.json.gz": "6eb774000469093c08e630db26dad847fceb920d2adad3e87df5069ceb0fc7bf",
+  "results/extension-a1/receipts/records-rarl-100.json.gz": "6a4df5a94dddf703c1356bd834e656b780600d9160365bfcaeb8fb0c65d0c84d",
+  "results/extension-a1/receipts/records-rarl-101.json.gz": "2716234496dded309221d030b09b61ed401fa8b8441a27d3fecf5e121a170be8",
+  "results/extension-a1/receipts/records-rarl-102.json.gz": "5a751270d7f8194fa9988e7ac441b67ecccf2aadc75d68eb520dc7771f535bae",
+  "results/extension-a1/receipts/records-rarl-103.json.gz": "51c31a8e898e99550d41a2005da91b3400aaec11151337f98212d7d3ff063e15",
+  "results/extension-a1/receipts/records-rarl-104.json.gz": "d5255ac101eb3377c8a6555d27e97ec3896757744e1400bf644f0fc9e7611eef",
+  "results/extension-a1/receipts/records-rarl-105.json.gz": "5558a995363d2eece952b1642e571aacb4c8c296b3e8b1119a3c6423c7f98a6a"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "cohort membership is seeds 100 to 105 x 3 modes, 18 rows",
+   "ok": true,
+   "detail": "18 rows"
+  },
+  {
+   "name": "row order matches runner order (seed, then baseline, random, rarl)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "precheck uses development seeds 0 and 1 only, disjoint from cohort",
+   "ok": true,
+   "detail": "[0, 1]"
+  },
+  {
+   "name": "precheck RARL reaches the 900 floor at x1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every curve has the 8 masses in order, values in [0, 1000]",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "heavy_score equals mean over x12..x32 (1 dp)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "default_mass_return equals curve x1",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "summary rows identical to records/*.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "each row matches its receipt: exit 0, mode and seed in cmd, stdout equals row",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "primary RARL minus random recomputed equals analysis file",
+   "ok": true,
+   "detail": "mean -14.22, sd 29.37, ci [-45.04, 16.61], 2 of 6 positive"
+  },
+  {
+   "name": "verdict label recomputed from protocol rules",
+   "ok": true,
+   "detail": "tie"
+  },
+  {
+   "name": "underpowered flag (SD above 58.3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ordering_rarl_minus_baseline recomputed",
+   "ok": true,
+   "detail": "mean -35.78, ci [-121.99, 50.42], interval tolerance 0.05"
+  },
+  {
+   "name": "random_minus_baseline recomputed",
+   "ok": true,
+   "detail": "mean -21.57, ci [-117.85, 74.71], interval tolerance 0.05"
+  },
+  {
+   "name": "count: policies at 1000 at x1",
+   "ok": true,
+   "detail": "18 of 18"
+  },
+  {
+   "name": "count: disturbed policies with undefined force ratio",
+   "ok": true,
+   "detail": "11 of 12"
+  },
+  {
+   "name": "baseline rows have no force profile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "force profile totals 4000 steps",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "count: heavy score range",
+   "ok": true,
+   "detail": "16.5 to 242.9"
+  },
+  {
+   "name": "sealed files unchanged (results/freeze.json sha256)",
+   "ok": true,
+   "detail": "[]"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap first two summary rows",
+   "rejected": true
+  },
+  {
+   "name": "score change: rarl seed 104 x12 return +300, heavy score and record rewritten to match",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop seed 105 from the cohort",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap rarl and random labels for seed 101",
+   "rejected": true
+  },
+  {
+   "name": "analysis edit: primary mean set to 120",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -14.22,
+  "primary_sd": 29.37,
+  "primary_ci95": [
+   -45.04,
+   16.61
+  ],
+  "primary_positive": "2 of 6",
+  "verdict": "tie"
+ }
+}

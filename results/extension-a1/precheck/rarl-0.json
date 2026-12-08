@@ -1,0 +1,22 @@
+{
+ "mode": "rarl",
+ "seed": 0,
+ "curve": {
+  "1": 1000.0,
+  "4": 1000.0,
+  "8": 621.5,
+  "12": 77.5,
+  "16": 42.0,
+  "20": 17.0,
+  "24": 12.0,
+  "32": 8.0
+ },
+ "heavy_score": 31.3,
+ "default_mass_return": 1000.0,
+ "force_profile": {
+  "ratio": null,
+  "n_high": 0,
+  "n_low": 4000
+ },
+ "seconds": 73.4
+}

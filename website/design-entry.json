@@ -1,0 +1,9 @@
+{
+ "slug": "rarl-pendulum-repro",
+ "institution": "NYU",
+ "area": "robot learning, adversarial reinforcement learning",
+ "accent": "#683848",
+ "type_pairing": "Charter / Iowan serif headings with system sans body and tabular figures",
+ "archetype": "lab bench sheet: question and finding on top, one seed bench below",
+ "signature": "pendulum bobs along the mass axis whose size grows with the pole mass multiplier"
+}

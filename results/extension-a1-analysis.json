@@ -1,0 +1,261 @@
+{
+ "run": "extension-a1",
+ "primary_contrast": "RARL minus random, heavy score (mean return over mass x12, 16, 20, 24, 32), paired by seed",
+ "primary": {
+  "pairs": 6,
+  "diffs": {
+   "100": -8.5,
+   "101": -26.4,
+   "102": 2.4,
+   "103": 22.0,
+   "104": -64.5,
+   "105": -10.3
+  },
+  "mean": -14.22,
+  "sd": 29.37,
+  "ci95": [
+   -45.04,
+   16.61
+  ],
+  "half_width": 30.83,
+  "positive": 2
+ },
+ "verdict": "tie: whole 95% interval inside [-100, 100]",
+ "underpowered": false,
+ "ordering_rarl_minus_baseline": {
+  "pairs": 6,
+  "diffs": {
+   "100": -7.0,
+   "101": -6.6,
+   "102": -201.3,
+   "103": 3.8,
+   "104": -21.5,
+   "105": 17.9
+  },
+  "mean": -35.78,
+  "sd": 82.13,
+  "ci95": [
+   -121.99,
+   50.42
+  ],
+  "half_width": 86.21,
+  "positive": 2
+ },
+ "random_minus_baseline": {
+  "pairs": 6,
+  "diffs": {
+   "100": 1.5,
+   "101": 19.8,
+   "102": -203.7,
+   "103": -18.2,
+   "104": 43.0,
+   "105": 28.2
+  },
+  "mean": -21.57,
+  "sd": 91.73,
+  "ci95": [
+   -117.85,
+   74.71
+  ],
+  "half_width": 96.28,
+  "positive": 4
+ },
+ "per_policy": [
+  {
+   "mode": "baseline",
+   "seed": 100,
+   "heavy_score": 41.8,
+   "default_mass_return": 1000.0,
+   "force_profile": null,
+   "seconds": 23.6
+  },
+  {
+   "mode": "random",
+   "seed": 100,
+   "heavy_score": 43.3,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 27.6
+  },
+  {
+   "mode": "rarl",
+   "seed": 100,
+   "heavy_score": 34.8,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 64.5
+  },
+  {
+   "mode": "baseline",
+   "seed": 101,
+   "heavy_score": 26.5,
+   "default_mass_return": 1000.0,
+   "force_profile": null,
+   "seconds": 22.6
+  },
+  {
+   "mode": "random",
+   "seed": 101,
+   "heavy_score": 46.3,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 24.4
+  },
+  {
+   "mode": "rarl",
+   "seed": 101,
+   "heavy_score": 19.9,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 72.5
+  },
+  {
+   "mode": "baseline",
+   "seed": 102,
+   "heavy_score": 242.9,
+   "default_mass_return": 1000.0,
+   "force_profile": null,
+   "seconds": 24.3
+  },
+  {
+   "mode": "random",
+   "seed": 102,
+   "heavy_score": 39.2,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 24.9
+  },
+  {
+   "mode": "rarl",
+   "seed": 102,
+   "heavy_score": 41.6,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 68.0
+  },
+  {
+   "mode": "baseline",
+   "seed": 103,
+   "heavy_score": 34.7,
+   "default_mass_return": 1000.0,
+   "force_profile": null,
+   "seconds": 22.3
+  },
+  {
+   "mode": "random",
+   "seed": 103,
+   "heavy_score": 16.5,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 23.6
+  },
+  {
+   "mode": "rarl",
+   "seed": 103,
+   "heavy_score": 38.5,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": 1.292877381377003,
+    "n_high": 34,
+    "n_low": 3966
+   },
+   "seconds": 74.4
+  },
+  {
+   "mode": "baseline",
+   "seed": 104,
+   "heavy_score": 45.6,
+   "default_mass_return": 1000.0,
+   "force_profile": null,
+   "seconds": 28.2
+  },
+  {
+   "mode": "random",
+   "seed": 104,
+   "heavy_score": 88.6,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 30.5
+  },
+  {
+   "mode": "rarl",
+   "seed": 104,
+   "heavy_score": 24.1,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 67.4
+  },
+  {
+   "mode": "baseline",
+   "seed": 105,
+   "heavy_score": 17.5,
+   "default_mass_return": 1000.0,
+   "force_profile": null,
+   "seconds": 22.7
+  },
+  {
+   "mode": "random",
+   "seed": 105,
+   "heavy_score": 45.7,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 27.4
+  },
+  {
+   "mode": "rarl",
+   "seed": 105,
+   "heavy_score": 35.4,
+   "default_mass_return": 1000.0,
+   "force_profile": {
+    "ratio": null,
+    "n_high": 0,
+    "n_low": 4000
+   },
+   "seconds": 66.2
+  }
+ ],
+ "precheck_default_mass_return": [
+  1000.0,
+  1000.0
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "paper": {
+  "title": "Robust Adversarial Reinforcement Learning",
+  "version": "arXiv 1703.02702v1",
+  "url": "https://arxiv.org/abs/1703.02702v1",
+  "pdf_sha256": "9b1e335e5464977f8331a4fd258c2d75605e8a3f7d62a9e93bed2986a0ab9625"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "3 Robust Adversarial RL (3.1, 3.2, 3.3, Algorithm 1)",
+  "4.1 Implementation",
+  "4.2 Evaluating Learned Policies (Table 1)",
+  "4.4.1 Evaluation with changing mass (Figure 5)",
+  "4.5 Visualizing the Adversarial Policy (Figure 8, InvertedPendulum)",
+  "6 Conclusion"
+ ],
+ "sections_skimmed": [
+  "2 Background",
+  "4.3 Robustness under Adversarial Disturbances",
+  "4.4.2 Evaluation with changing friction",
+  "5 Related Research",
+  "References"
+ ],
+ "pages_total": 10,
+ "pages_read": 8,
+ "pages_skimmed": 2,
+ "figures_total": 9,
+ "figures_inspected": [
+  "Figure 5 mass_robustness (rendered from the arXiv source PDF as an image; InvertedPendulum panel read in detail)",
+  "Figure 1 all_envs (caption)",
+  "Table 1"
+ ],
+ "code": {
+  "repo": "none used; mechanism to be reimplemented. Upstream https://github.com/lerrel/rllab-adv and https://github.com/lerrel/gym-adv carry no license file",
+  "commit": "rllab-adv 13abc58f2d743ccdde12f9635e2dde36c77ca56c; gym-adv a15d2a1be785b82d9ce4abdb98a568e37127cdf1",
+  "license": "none found",
+  "files_read": []
+ },
+ "excluded": [
+  {
+   "path": "upstream rllab-adv and gym-adv source",
+   "reason": "no license file; reimplementation planned, so no upstream code path is reproduced"
+  },
+  {
+   "path": "HalfCheetah, Swimmer, Hopper, Walker2d results",
+   "reason": "outside the reproduced InvertedPendulum result; skimmed only"
+  }
+ ],
+ "open_questions": [
+  "TRPO batch size and step size are not stated (selected by grid search); the reimplementation must choose and record its own.",
+  "Adversary force magnitude bound for InvertedPendulum is not stated in the text read.",
+  "Text says the InvertedPendulum mass is 4.89, while Figure 5's pendulum-mass axis runs 0 to 300; the unit or scaling of the axis is unclear.",
+  "Figure 5 does not say how many policies or test episodes each point averages; the text says 50 policies were trained per task."
+ ]
+}

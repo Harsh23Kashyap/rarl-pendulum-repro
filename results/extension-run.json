@@ -1,0 +1,42 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_extension_a1.py extension-a1",
+ "started": "2026-12-05T19:02:32+0530",
+ "finished": "2026-12-05T19:18:10+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension-a1/summary.json",
+  "results/extension-a1/progress.jsonl",
+  "results/extension-a1-analysis.json",
+  "results/extension-a1.log",
+  "results/extension-a1/records/baseline-100.json",
+  "results/extension-a1/records/baseline-101.json",
+  "results/extension-a1/records/baseline-102.json",
+  "results/extension-a1/records/baseline-103.json",
+  "results/extension-a1/records/baseline-104.json",
+  "results/extension-a1/records/baseline-105.json",
+  "results/extension-a1/records/random-100.json",
+  "results/extension-a1/records/random-101.json",
+  "results/extension-a1/records/random-102.json",
+  "results/extension-a1/records/random-103.json",
+  "results/extension-a1/records/random-104.json",
+  "results/extension-a1/records/random-105.json",
+  "results/extension-a1/records/rarl-100.json",
+  "results/extension-a1/records/rarl-101.json",
+  "results/extension-a1/records/rarl-102.json",
+  "results/extension-a1/records/rarl-103.json",
+  "results/extension-a1/records/rarl-104.json",
+  "results/extension-a1/records/rarl-105.json"
+ ],
+ "receipts": 20,
+ "amendment": "AMENDMENT-1.md",
+ "first_run_kept": {
+  "dir": "results/extension",
+  "exit_code": 1,
+  "started": "2026-12-05T18:29:39+0530",
+  "finished": "2026-12-05T19:01:29+0530",
+  "receipts": 2,
+  "reason": "both precheck children crashed on import (sysctl not on child PATH); no policy trained"
+ },
+ "primary_result": "RARL minus random heavy score, 6 of 6 pairs: mean -14.2, 95% t interval [-45.0, 16.6]; RARL ahead on 2 of 6 seeds; target (mean above 100, lower bound above 0) missed; protocol label: tie (interval inside [-100, 100])"
+}

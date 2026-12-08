@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>A heavier pole: learned adversary or random pushes</title>
+  <meta name="description" content="An independent check of the inverted pendulum mass result from Robust Adversarial Reinforcement Learning, with a random-force control at the same bound.">
+  <script type="module" crossorigin src="/rarl-pendulum-repro/assets/main-DHTRe0p4.js"></script>
+  <link rel="stylesheet" crossorigin href="/rarl-pendulum-repro/assets/main-B5cSRVYC.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page reads one file, data.json, next to this page; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <header class="lead">
+        <p class="kicker">Inverted pendulum, pole mass test</p>
+        <h1>Does a learned adversary keep a heavier pole upright?</h1>
+        <p class="measure">Robust Adversarial Reinforcement Learning (Pinto, Davidson, Sukthankar and Gupta) trains a balancing policy against a second agent that learns where to push. On the inverted pendulum, the paper reports that policies trained this way keep full return to a heavier pole than policies trained with no pushes. We rebuilt the method and asked a narrower question: does the learned adversary beat random pushes of the same size?</p>
+        <section class="finding" aria-labelledby="finding-h">
+          <h2 id="finding-h">Result on the inverted pendulum, 2 N bound, heavy masses, 6 training seeds</h2>
+          <p class="big" data-claim="C1"></p>
+          <p data-claim="C2"></p>
+          <p data-claim="C3"></p>
+          <h3>The random-force control on the same setup</h3>
+          <p data-claim="C6"></p>
+          <p class="example">Saved example on the bench below: seed <span data-seed-label>103</span>, the one RARL policy whose pole angle ever passed 0.1 rad. <a href="#bench-h">Inspect it and export its evidence</a></p>
+        </section>
+      </header>
+
+      <section class="half paper" aria-labelledby="paper-h">
+        <h2 id="paper-h">The paper: training against an adversary that learns where to push</h2>
+        <div class="measure">
+          <h3>What it set out to do</h3>
+          <p>A policy trained in simulation can fail when the test differs from training, for example when the pole is heavier. The paper treats those differences as forces from a second agent that is rewarded when the first one fails, and trains the two as a zero-sum game.</p>
+          <h3>The method in plain terms</h3>
+          <p>The protagonist balances the pole. The adversary applies a bounded force to the pole and learns where that force does the most harm. Training alternates: improve the protagonist against the current adversary, then improve the adversary against the current protagonist. At test time the adversary is removed and the pole mass is changed.</p>
+          <h3>What the paper reported on the inverted pendulum</h3>
+          <p>RARL kept full return over a wider range of test pole masses than its baseline trained without an adversary. The paper trained with TRPO and used more iterations and more seeds than this study.</p>
+          <h3>Our reproduction of that ordering: PPO, 2 N bound, 6 seeds per arm</h3>
+          <p data-claim="C15"></p>
+          <p data-claim="C10"></p>
+          <p data-claim="C8"></p>
+          <p data-claim="C9"></p>
+          <p>This setup differs from the paper's in optimizer (PPO, not TRPO), training length, seed count, simulator version and the force bound, which the paper does not state. Any of these could explain the gap. We read it as a difference in setup, not as a test of the paper's claim.</p>
+          <p data-claim="C12"></p>
+        </div>
+      </section>
+
+      <section class="half ours" aria-labelledby="ours-h">
+        <h2 id="ours-h">Our extension: learned adversary against random force at the same 2 N bound</h2>
+        <div class="measure">
+          <p>The control arm uses the same training code, the same force channel and the same bound, with forces drawn uniformly at every step. If learning where to push matters, RARL should score above this arm at heavy masses.</p>
+          <p data-claim="C5"></p>
+          <h3>Primary contrast, heavy score, paired by seed</h3>
+          <p data-claim="C1"></p>
+          <p data-claim="C4"></p>
+          <p data-claim="C7"></p>
+          <h3>Mechanism check: force near failure, 2 N bound</h3>
+          <p data-claim="C11"></p>
+          <h3>Checks on the cohort run</h3>
+          <p data-claim="C13"></p>
+          <p data-claim="C14"></p>
+        </div>
+      </section>
+
+      <section class="bench" aria-labelledby="bench-h">
+        <h2 id="bench-h">Seed bench: one training seed, three arms, undisturbed return as the pole gets heavier</h2>
+        <p class="measure">Pick a training seed. The chart shows the three policies trained from it, evaluated with no pushes at each pole mass multiplier. The shaded columns are the heavy masses that make up the heavy score.</p>
+        <div class="seed-row" role="group" aria-label="Training seed" id="seeds"></div>
+        <div class="bench-grid">
+          <figure class="chart-wrap">
+            <div class="scroll-region" role="region" aria-label="Return by pole mass chart" tabindex="0">
+              <svg id="chart" viewBox="0 0 640 380" role="img" aria-labelledby="chart-title"><title id="chart-title">Undisturbed return by pole mass multiplier</title></svg>
+            </div>
+            <figcaption>
+              <span class="key"><svg viewBox="0 0 24 12" aria-hidden="true"><line x1="0" y1="6" x2="24" y2="6" class="l-rarl"/></svg>RARL</span>
+              <span class="key"><svg viewBox="0 0 24 12" aria-hidden="true"><line x1="0" y1="6" x2="24" y2="6" class="l-random"/></svg>Random force</span>
+              <span class="key"><svg viewBox="0 0 24 12" aria-hidden="true"><line x1="0" y1="6" x2="24" y2="6" class="l-baseline"/></svg>Baseline, no force</span>
+            </figcaption>
+            <div class="play-row">
+              <button id="play" type="button">Add weight</button>
+              <button id="reset" type="button">Show all masses</button>
+              <span id="playstate" aria-live="polite">paused</span>
+            </div>
+          </figure>
+          <div class="evidence" aria-live="polite">
+            <h3 id="seed-h">Seed</h3>
+            <dl id="scores"></dl>
+            <p id="pair-diff" class="diff"></p>
+            <p id="force-note" class="note"></p>
+            <button id="export" type="button" class="primary">Export this seed (JSON)</button>
+            <p id="export-status" class="note" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="scroll-region" role="region" aria-label="Return at each mass for the selected seed" tabindex="0">
+          <table id="curve-table"><caption>Undisturbed return at each pole mass multiplier, selected seed</caption></table>
+        </div>
+      </section>
+
+      <section class="more" aria-labelledby="more-h">
+        <h2 id="more-h">Methods, limits, evidence and sources</h2>
+        <details>
+          <summary>Methods and limits</summary>
+          <div class="measure">
+            <p data-claim="C15"></p>
+            <p data-claim="C5"></p>
+            <p>One task, one test axis (pole mass), one force bound, PPO and a short training budget. The paper's other tasks, its friction test and its variance bands are not tested. The paper's mass axis could not be mapped onto this one, so only the ordering is compared. Every arm collapsed at the heavy masses, so the comparison is between low scores. The upstream code carries no license and was not used; the mechanism was reimplemented.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Evidence: every claim on this page</summary>
+          <ol id="claim-list" class="measure"></ol>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul class="measure">
+            <li><a href="https://arxiv.org/abs/1703.02702v1">Robust Adversarial Reinforcement Learning</a>, Pinto, Davidson, Sukthankar and Gupta, arXiv, version one. Arxiv default license; read, not redistributed.</li>
+            <li>Gymnasium and MuJoCo from their public releases, used as installed packages.</li>
+            <li>The paper's code repositories carry no license file, so none of their code is used here.</li>
+            <li>Design review with the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Robust Adversarial Reinforcement Learning; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/rarl-pendulum-repro">Source and supplied research evidence</a></p></body>
+</html>
